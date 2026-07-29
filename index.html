@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMKM Kubang Tangah - Katalog Produk Lokal Sawahlunto</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Feather Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- Hubungkan ke file CSS terpisah -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i data-feather="feather" style="color: #6C8C7B;"></i> Produk Khas Kubang Tangah
+            </div>
+            <div class="header-contact">
+                <a href="#" class="phone-btn" id="waTopBtn">
+                    <span id="store-phone-display"></span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+<!-- HERO -->
+    <section class="hero container">
+        <div class="badge">✨ Pesona Desa Kubang Tangah</div>
+        <h1>Dukung Karya <span>Lokal,</span> <br> Majukan Ekonomi Desa.</h1>
+        <p id="store-desc"></p>
+    </section>
+
+    <!-- SEARCH & FILTER -->
+    <section class="container">
+        <div class="tools">
+            <div class="categories" id="category-container">
+                <!-- Categories injected by JS -->
+            </div>
+            <div class="search-box">
+                <i data-feather="search"></i>
+                <input type="text" id="searchInput" placeholder="Cari baju/kain...">
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT GRID -->
+    <section class="container grid" id="product-grid">
+        <!-- Products injected by JS -->
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-grid">
+            <div>
+                <div class="footer-logo">
+                    <i data-feather="map"></i> UMKM Kubang Tangah
+                </div>
+                <p class="footer-desc">Wadah promosi resmi produk-produk Usaha Mikro Kecil dan Menengah (UMKM) kebanggaan Desa Kubang Tangah. Bersama kita majukan potensi lokal Sawahlunto.</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Tanya & Order</h4>
+                <div class="contact-item">
+                    <i data-feather="map-pin" style="color: #6C8C7B;"></i>
+                    <span id="store-address"></span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-content">
+            <img src="" alt="" class="modal-img" id="modalImg">
+            <div class="modal-body">
+                <button class="modal-close" id="closeModal"><i data-feather="x"></i></button>
+                <div class="modal-tag" id="modalTag"></div>
+                <h2 class="modal-title" id="modalTitle"></h2>
+                <div class="modal-price" id="modalPrice"></div>
+                <p class="modal-desc" id="modalDesc"></p>
+                
+                <a href="#" class="btn-wa-modal" id="modalWaBtn" target="_blank">
+                    <i data-feather="message-circle" style="width:18px;" ></i> Tanya Stok ke Admin
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hubungkan ke file JavaScript terpisah -->
+    <script src="script.js"></script>
+</body>
+</html>
